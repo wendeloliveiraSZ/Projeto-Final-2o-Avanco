@@ -1,0 +1,12 @@
+﻿# Chave do Gemini e variaveis de ambiente (nunca enviar)
+*.env
+chave_gemini.env
+
+# Arquivos locais do Android/Flutter
+**/local.properties
+**/build/
+**/.dart_tool/
+**/.idea/
+*.iml
+.DS_Store
+Thumbs.db
